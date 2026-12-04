@@ -28,3 +28,20 @@ h1
     background-color: burlywood;
     cursor:pointer;
 }
+.navbar
+{
+border-style: solid;
+background-color:burlywood ;
+padding: 1%;
+text-align: center;
+}
+.navbar a{
+    padding: 1%;
+    cursor: pointer;
+    color: black;
+    text-decoration: none;
+    font-size: medium;
+}
+.navbar a:hover{
+background-color: gray;
+}
